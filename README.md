@@ -25,7 +25,7 @@
 
 ## Deskripsi
 
-Aplikasi web manajemen inventaris produk bernama **InventarisKu** yang dibangun menggunakan framework Laravel. Aplikasi ini memiliki sistem autentikasi (registrasi dan login) serta fitur CRUD (Create, Read, Update, Delete) untuk mengelola data produk. Setiap pengguna hanya dapat mengelola produk miliknya sendiri (data terisolasi per pengguna). Desain menggunakan gaya neurobrutalist dengan tampilan yang tegas, kontras, dan ekspresif.
+Sistem web manajemen inventaris produk bernama **InventarisKu** yang dibangun menggunakan framework Laravel. Aplikasi ini memiliki sistem autentikasi (registrasi dan login) serta fitur CRUD (Create, Read, Update, Delete) untuk mengelola data produk. Setiap pengguna hanya dapat mengelola produk miliknya sendiri (data terisolasi per pengguna). Desain menggunakan gaya neurobrutalist dengan tampilan yang tegas, kontras, dan ekspresif.
 
 ---
 
